@@ -42,8 +42,8 @@
 |---|---|
 | [ai_improvement_log.md](ai_improvement_log.md) | AI 개선 이력 IMP-001~(현상, 원인, 결정, 효과) |
 | [feedback_to_improvement_map.md](feedback_to_improvement_map.md) | 사용자 의견 → 개선 대응표(CR·IMP, 발표용) |
-| [ai_prompt_inventory.md](ai_prompt_inventory.md) | AI 기능 7개와 시스템 프롬프트 목록 |
-| [ai_prompts_learning_path.md](ai_prompts_learning_path.md) | 학습 경로 설정의 실제 프롬프트(호출 1~3) |
+| [ai_prompt_inventory.md](ai_prompt_inventory.md) | AI 기능 7개와 시스템 프롬프트 목록, 튜터의 RAG·장기 메모리 흐름, 튜터·인사이트 프롬프트 전문 |
+| [ai_prompts_learning_path.md](ai_prompts_learning_path.md) | 학습 경로 설정의 흐름과 실제 프롬프트 전문(직무 예시, 과정·수준 추천, 계획 3단계) |
 | [plan_prompt_improvement_proposal.md](plan_prompt_improvement_proposal.md), [plan_prompt_v2_draft.md](plan_prompt_v2_draft.md), [plan_prompt_test_2026-11-09.md](plan_prompt_test_2026-11-09.md) | 계획 생성 3단계 호출(CR-012)에 이른 제안·초안·비교 시험 |
 | [phase6_chunk_review.md](phase6_chunk_review.md), [phase6c_resource_links.md](phase6c_resource_links.md) | RAG 자료 조각 검토, 검토된 학습 링크 |
 
